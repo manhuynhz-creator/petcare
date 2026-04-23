@@ -1,7 +1,7 @@
 echo "# petcare" >> README.md
 git init
 git add README.md
-git commit -m "first commit"
+git commit -m "Pet care game"
 git branch -M main
-git remote add origin https://github.com/manhuynhz-creator/petcare.git
+git remote add origin https://github.com/manhuynhz-creator/pet-care-game.git
 git push -u origin main
